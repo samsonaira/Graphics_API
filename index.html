@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starfall Salvage - Canvas Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-layout">
+      <section class="game-card">
+        <canvas id="gameCanvas" width="900" height="560">
+          Your browser does not support the HTML5 Canvas API.
+        </canvas>
+      </section>
+
+      <aside class="panel">
+        <h1>Starfall Salvage</h1>
+        <p>Catch falling energy cores with the magnetic basket. Avoid red debris.</p>
+
+        <div class="stats" aria-live="polite">
+          <span>Score: <strong id="score">0</strong></span>
+          <span>Lives: <strong id="lives">3</strong></span>
+          <span>Level: <strong id="level">1</strong></span>
+        </div>
+
+        <button id="startButton" type="button">Start Game</button>
+        <button id="resetButton" type="button">Reset</button>
+
+        <p class="hint">Move with A/D, arrow keys, mouse, or touch.</p>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
